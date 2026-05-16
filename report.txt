@@ -1,0 +1,77 @@
+=== Network Threat Detector Report V6 ===
+
+--------------------------------
+IP: 192.168.1.10
+Domain: google.com
+Requests: 15
+Severity: LOW
+Status: Normal
+
+--------------------------------
+IP: 45.33.21.90
+Domain: random-login.xyz
+Requests: 250
+Severity: MEDIUM
+Status: ALERT
+Reason: Suspicious domain extension detected: .xyz
+Reason: High number of requests detected
+
+--------------------------------
+IP: 8.8.8.8
+Domain: dns.google
+Requests: 40
+Severity: LOW
+Status: Normal
+
+--------------------------------
+IP: 185.220.101.45
+Domain: suspicious-site.ru
+Requests: 500
+Severity: MEDIUM
+Status: ALERT
+Reason: Suspicious domain extension detected: .ru
+Reason: High number of requests detected
+
+--------------------------------
+IP: 172.16.0.5
+Domain: github.com
+Requests: 25
+Severity: LOW
+Status: Normal
+
+--------------------------------
+IP: 91.200.12.77
+Domain: free-money-now.biz
+Requests: 700
+Severity: HIGH
+Status: ALERT
+Reason: Suspicious domain extension detected: .biz
+Reason: High number of requests detected
+
+--------------------------------
+IP: 77.88.99.11
+Domain: fake-update.top
+Requests: 900
+Severity: HIGH
+Status: ALERT
+Reason: Suspicious domain extension detected: .top
+Reason: High number of requests detected
+
+--------------------------------
+IP: 200.10.10.10
+Domain: malware-download.tk
+Requests: 1200
+Severity: HIGH
+Status: ALERT
+Reason: Suspicious domain extension detected: .tk
+Reason: High number of requests detected
+
+--------------------------------
+IP: 45.33.21.90
+Domain: random-login.xyz
+Requests: 250
+Severity: MEDIUM
+Status: ALERT
+Reason: Suspicious domain extension detected: .xyz
+Reason: High number of requests detected
+

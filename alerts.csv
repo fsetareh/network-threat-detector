@@ -1,0 +1,10 @@
+IP,Domain,Requests,Severity,Status
+192.168.1.10,google.com,15,LOW,Normal
+45.33.21.90,random-login.xyz,250,MEDIUM,ALERT
+8.8.8.8,dns.google,40,LOW,Normal
+185.220.101.45,suspicious-site.ru,500,MEDIUM,ALERT
+172.16.0.5,github.com,25,LOW,Normal
+91.200.12.77,free-money-now.biz,700,HIGH,ALERT
+77.88.99.11,fake-update.top,900,HIGH,ALERT
+200.10.10.10,malware-download.tk,1200,HIGH,ALERT
+45.33.21.90,random-login.xyz,250,MEDIUM,ALERT

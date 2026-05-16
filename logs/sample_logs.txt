@@ -1,0 +1,9 @@
+IP: 192.168.1.10 | Domain: google.com | Requests: 15
+IP: 45.33.21.90 | Domain: random-login.xyz | Requests: 250
+IP: 8.8.8.8 | Domain: dns.google | Requests: 40
+IP: 185.220.101.45 | Domain: suspicious-site.ru | Requests: 500
+IP: 172.16.0.5 | Domain: github.com | Requests: 25
+IP: 91.200.12.77 | Domain: free-money-now.biz | Requests: 700
+IP: 77.88.99.11 | Domain: fake-update.top | Requests: 900
+IP: 200.10.10.10 | Domain: malware-download.tk | Requests: 1200
+IP: 45.33.21.90 | Domain: random-login.xyz | Requests: 250
